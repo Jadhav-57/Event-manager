@@ -1,0 +1,10 @@
+body { font-family: Arial, sans-serif; margin: 0; padding: 20px; background: #f4f4f4; }
+.container { max-width: 800px; margin: 0 auto; }
+form { display: flex; flex-direction: column; gap: 10px; }
+input, button { padding: 10px; }
+button { background: #007bff; color: white; border: none; cursor: pointer; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+th { background: #f2f2f2; }
+/* Accessibility: High contrast */
+a, button:focus { outline: 2px solid #007bff; }

@@ -1,0 +1,17 @@
+.env
+node_modules
+dist
+build
+venv
+__pycache__
+*.log
+*.pyc
+.DS_Store
+.idea
+.vscode
+*.swp
+*.swo
+*.bak
+*.tmp
+*.zip
+*.tar.gz
